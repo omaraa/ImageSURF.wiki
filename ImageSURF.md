@@ -8,6 +8,6 @@ ImageSURF adds a Segmentation >> ImageSURF folder of commands to the ImageJ plug
 
 * About ImageSURF
 * Advanced
-* * ImageSURF Classifier Settings
-* * Preview Image Features
-* * Select Image Features
+  * ImageSURF Classifier Settings
+  * Preview Image Features
+  * Select Image Features
