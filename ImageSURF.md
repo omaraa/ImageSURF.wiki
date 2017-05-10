@@ -41,3 +41,68 @@ The maximum number of features to use in the ImageSURF classifier. If the select
 
 ### Random seed
 A random seed to ensure repeatability when training ImageSURF classifiers. A seed will be randomly created if none is entered.
+
+## Advanced >> Preview Image Features
+Calculate all selected image features for the currently active image and display them as a new image stack.
+
+## Advanced >> Select Image Features
+
+### Identity
+The original unfiltered image.
+
+### Mean
+The mean pixel value in the near neighborhood of the target pixel.
+
+### Minimum
+The minimum pixel value in the near neighborhood of the target pixel.
+
+### Maximum
+The maximum pixel value in the near neighborhood of the target pixel.
+
+### Median
+The median pixel value in the near neighborhood of the target pixel. WARNING: The median filter is computationally expensive and may substantially increase the processing time, especially when calculated with a large radius.
+
+### Standard deviation
+The standard deviation of pixel values in the near neighborhood of the target pixel.
+
+### Range
+The difference between the maximum and minimum pixel values in the near neighborhood of the target pixel.
+
+### Gaussian
+Applies Gaussian smoothing to the image.
+
+### Difference of Gaussians (Edge detection)
+Difference of two Gaussian filters with different sigma.
+
+### Difference from mean
+Difference between the target pixel value and the mean pixel value in the near neighborhood of the target pixel.
+
+### Difference from min
+Difference between the target pixel value and the minimum pixel value in the near neighborhood of the target pixel.
+
+### Difference from maximum
+Difference between the target pixel value and the maximum pixel value in the near neighborhood of the target pixel.
+
+### Difference from median
+Difference between the target pixel value and the median pixel value in the near neighborhood of the target pixel. WARNING: The median filter is computationally expensive and may substantially increase the processing time, especially when calculated with a large radius.
+
+### Difference from Gaussian
+Difference between the target pixel value and the Gaussian filtered pixel value in the near neighborhood of the target pixel.
+
+### Locally scaled intensity
+Scales the target pixel value to the range of the maximum and minimum pixel values in the near neighborhood of the target pixel.
+
+### Entropy
+Entropy of the histogram of pixel values in the near neighborhood of the target pixel.
+
+### Difference of Entropy
+Difference of two Entropy filters with different radii.
+
+### Minimum filter radius
+The minimum radius (in pixels) to be considered for feature calculation.
+
+### Maximum filter radius
+The maximum radius (in pixels) to be considered for feature calculation. WARNING: Some large radius feature calculations may require substantial computing time.
+
+### Selected filter radii
+The filter radii selected using the minimum and maximum sliders above.
