@@ -19,7 +19,7 @@ ImageSURF adds a Segmentation >> ImageSURF folder of commands to the ImageJ plug
 Displays text briefly describing ImageSURF and the location of the GitHub repository and wiki.
 
 ## Advanced >> ImageSURF Classifier Settings
-Displays a dialogue of ImageSURF classifier Settings.
+Displays a dialogue of ImageSURF classifier Settings. These setting are used when the classifier is trained using the Train ImageSURF Classifier command.
 
 ### Number of trees
 The number of random trees to build for the classifier. More trees will result in a more robust classifier, but require more computing time to build.
@@ -108,10 +108,56 @@ The maximum radius (in pixels) to be considered for feature calculation. WARNING
 The filter radii selected using the minimum and maximum sliders above.
 
 ## Apply ImageSURF Classifier
+Applies a previously trained ImageSURF classifier to the currently active image.
+
 ### ImageSURF classifier
-The ImageSURF classifier file created using the Train ImageSURF Classifier command.
+An ImageSURF classifier file created using the Train ImageSURF Classifier command.
 
 ## Batch Apply ImageSURF Classifier
-###ImageSURF Classifier File
+Applies a previously trained ImageSURF classifier to images in the specified folder. Images can be filtered using a simple pattern.
+
+### ImageSURF Classifier
+An ImageSURF classifier file created using the Train ImageSURF Classifier command.
+
+### Input images folder
+Folder of images to segment. ImageSURF will attempt to segment all images in this folder, unless a file name pattern is set.
+
+### Input image file names contain
+A pattern string to limit the input files. ONLY files that contain this exact, case-sensitive, string will be segmented. e.g., ".tif" will exclude all files that do not "contain ".tif" in the file name.
+
+### Segmented image output path
+Folder to save image segmentation output to. Segmentation output images are saved with the same name as input images. Any files with matching names WILL BE OVER-WRITTEN.
 
 ## Train ImageSURF Classifier
+Train an ImageSURF classifier using settings from the Advanced >> ImageSurf Classifier Settings command and filters from  the Advanced >> Select ImageSURF Filters command. If classifier training is performed using a macro, settings should be set in these two commands first during macro recording to ensure consistent settings when the macro is run.
+
+### Training images path
+Folder of images to use as training input. Images must be single-plane greyscale images with the same bit-depth.
+
+### Annotated training images path
+Folder of annotated images to use as training input. These images should be a copy of the training images with identical names, converted to an RGB format with signal and background pixels annotated in the colors selected below. 
+
+### Input file names contain
+A pattern string to limit the input image and label files. ONLY files that contain this exact, case-sensitive, string will be used as training input. e.g., ".tif" will exclude all files that do not contain ".tif" in the file name.
+
+### Signal pixel annotation color
+Pixels in the annotation files with this color will be used as signal examples. Signal pixels may be annotated with any 24-bit RGB color, but ONLY PIXELS WITH THE SELECTED COLOR WILL BE USED AS SIGNAL EXAMPLES.
+
+### Background pixel annotation color
+Pixels in the annotation files with this color will be used as background examples. Background pixels may be annotated with any 24-bit RGB color, but ONLY PIXELS WITH THE SELECTED COLOR WILL BE USED AS BACKGROUND EXAMPLES.
+
+### Save calculated features
+If checked, calculated images features will be saved as a ".features" file under imagesurf-data in the input images directory. Saving image features can drastically reduce the time required to re-train and re-segment image but may use large amounts of disk space.
+
+### Classifier output path
+Where the classifier will be saved. A ".imagesurf" file extension is recommended.
+
+### After training
+What to do after training:
+#### Do nothing
+Do  nothing.
+#### Segment training images and display as stacks
+Display the training images and segmented images as two separate image stacks. Stacks will be sized to the largest dimensions of the training images.
+#### Segment training images and save
+Segment the training images and save the output. Output will be saved to an imagesurf-data/segmented folder in the input images folder.
+
