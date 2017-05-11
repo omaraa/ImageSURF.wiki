@@ -3,7 +3,7 @@ ImageSURF (Image Segmentation Using Random Forests) is an ImageJ plugin and Java
 # Installation
 ImageSURF can be installed by adding [http://sites.imagej.net/ImageSURF/ ](http://sites.imagej.net/ImageSURF/ ) to your ImageJ2/FIJI update sites list. For information about using update sites see [http://imagej.net/Following_an_update_site](http://imagej.net/Following_an_update_site).
 
-# Usage
+# Commands
 ImageSURF adds a Segmentation >> ImageSURF folder of commands to the ImageJ plugins menu. The included commands are:
 
 * About ImageSURF
@@ -106,3 +106,12 @@ The maximum radius (in pixels) to be considered for feature calculation. WARNING
 
 ### Selected filter radii
 The filter radii selected using the minimum and maximum sliders above.
+
+## Apply ImageSURF Classifier
+### ImageSURF classifier
+The ImageSURF classifier file created using the Train ImageSURF Classifier command.
+
+## Batch Apply ImageSURF Classifier
+###ImageSURF Classifier File
+
+## Train ImageSURF Classifier
