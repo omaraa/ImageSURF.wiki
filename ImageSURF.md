@@ -161,3 +161,4 @@ Display the training images and segmented images as two separate image stacks. S
 #### Segment training images and save
 Segment the training images and save the output. Output will be saved to an imagesurf-data/segmented folder in the input images folder.
 
+# Usage
