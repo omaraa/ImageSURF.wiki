@@ -153,7 +153,7 @@ If checked, calculated images features will be saved as a ".features" file under
 Where the classifier will be saved. A ".imagesurf" file extension is recommended.
 
 ### After training
-What to do after training:
+What to do after classifier has been trained and saved:
 #### Do nothing
 Do  nothing.
 #### Segment training images and display as stacks
