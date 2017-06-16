@@ -1,5 +1,15 @@
 ImageSURF (Image Segmentation Using Random Forests) is an ImageJ plugin and Java API for pixel-based image segmentation that uses an optimised implementation of the Random Forests machine learning algorithm and a set of selected image features.
 
+# General description and workflow
+
+## What _is_ ImageSURF?
+
+ImageSURF is a machine-learning based pixel segmentation plugin for ImageJ2 and FIJI, designed to replace thresholding and similar approaches for image segmentation. It takes greyscale or colour images, and on the basis of annotations (colours painted on example images by the user) is able to derive rules for classifying image pixels into distinct classes using a set of features describing the pixels and their surroundings. In this context “features” means numerical values calculated from the brightness of each pixel and its neighbours, across circular areas of user-selectable sizes. This approach allows consistent segmentation of microscopic and other images where the brightness and feature intensity may vary across the extent of the image, and is far more sensitive to context and image texture than thresholding-based methods.
+
+## How ImageSURF is used
+
+The intended workflow for ImageSURF is that the images for an experiment be acquired under consistent conditions (e.g. tissue stained using identical procedures and imaged on the same microscope with matching settings), although some variation can be tolerated by the software. The user then selects images (or cropped sections of images, preferably randomly) across all experimental conditions, as representative training images for the first stage of the process. The user then copies the training images and annotates the copies as ‘signal’ and ‘background’ using two distinct colours (e.g. red and blue, but any distinct colours can be used) using bitmap editing software such as Photoshop or GIMP to paint parts of the images. For multiple pixel classes, each class must be annotated using a distinct colour. When marking images, the pixels for a given class must all be exactly the same colour, so a painting tool with “soft” edges (e.g. the Photoshop brush tool) is not suitable for annotating images. Instead a drawing tool such as the pencil tool in Photoshop, which has no softening or smoothing at the edges, must be used (fig 1).
+
 # Installation
 ImageSURF can be installed by adding [http://sites.imagej.net/ImageSURF/ ](http://sites.imagej.net/ImageSURF/ ) to your ImageJ2/FIJI update sites list. For information about using update sites see [http://imagej.net/Following_an_update_site](http://imagej.net/Following_an_update_site).
 
