@@ -1,5 +1,3 @@
-ImageSURF (Image Segmentation Using Random Forests) is an ImageJ plugin and Java API for pixel-based image segmentation that uses an optimised implementation of the Random Forests machine learning algorithm and a set of selected image features.
-
 # Overview
 
 ImageSURF is a machine-learning based pixel segmentation plugin for ImageJ2/ FIJI, designed to replace thresholding and similar approaches for image segmentation. It takes greyscale or colour images, and on the basis of annotations (colours painted on example images by the user) is able to derive rules for classifying image pixels into distinct classes using a set of features describing the pixels and their surroundings. In this context “features” means numerical values calculated from the brightness of each pixel and its neighbours, across circular areas of user-selectable sizes. This approach allows for consistent segmentation of microscopic and other images where the brightness and feature intensity may vary across the extent of the image, and is far more sensitive to context and image texture than thresholding-based methods.
