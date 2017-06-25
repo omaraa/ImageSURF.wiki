@@ -2,19 +2,7 @@ The following differential interference contrast image was acquired with a low q
 
 [image 1]
 
-##Step 1: Prepare input images
-Three sets of images are used as the training input for ImageSURF: the raw images, RGB images for visualisation and RGB images with class annotations. Each set of images must be stored in a separate directory.
-
-The **raw image** set contains the un-modified images with the maximum amount of information. e.g., multi-channel 12-bit greyscale images from a confocal image acquisition system.
-
-The **RGB image set for visualisation** is a view of the raw image set that has been brightness/contrast scaled and pseudo-coloured such that a human rater can interpret it.
-
-The **RGB image set with class annotations** is the RGB image set with class annotations as distinctly coloured pixels.
-
-ImageSURF reads the annotated and un-annotated RGB image sets and interprets differing pixels as class annotations. Each distinct colour is assigned a class index based on the hexadecimal RGB value in descending order. e.g., given two colours, red #FF0000 and blue #0000FF, red will be assigned index 0 and blue will be assigned index 1 because #FF0000 > #0000FF.
-
-
-To allow colour annotation and ImageSURF training, the image is first copied and converted to RGB 8 bit. All operations should be performed using a lossless format such as TIFF, since for example JPEG compression can introduce errors.
+To allow colour annotation and ImageSURF training, the image is first converted to RGB 8 bit. All operations should be performed using a lossless format such as TIFF, since for example JPEG compression can introduce errors.
 
 [image 2]
 
@@ -23,3 +11,11 @@ The image is then annotated using the Pencil tool in Photoshop, using red for th
 [image 3] [image 4]
 
 The Pencil tool is used because it either colours pixels or it doesn’t – i.e. there is no smoothing or anti-aliasing at the edge of the lines drawn. This ensures that the image is marked using only pixels of the exact colour chosen, without blended pixels which would be interpreted as different colours.
+
+Like this:
+[image 5]
+
+But **not** like this:
+[image 6]
+
+This annotated image is saved with the same file name, but in a different folder to the original image. Both originals and annotated images are needed for the training process, and must have corresponding file names in two different folders (i.e. the file list for the “originals” folder should be the same as that of the “annotations” folder).
