@@ -8,7 +8,8 @@ ImageSURF can be installed by adding [http://sites.imagej.net/ImageSURF/ ](http:
 # Workflow
 The recommended workflow for ImageSURF is an iterative process of annotation and verification to train ImageSURF classifiers that can then be applied to large sets of images.
 
-Figure 9 ImageSURF pixel classifier training workflow. A representative set of sub-images are selected and cropped from the full image set and sparsely annotated as signal or background using a bitmap image software package. The sub-images and annotations are used as the input to train an ImageSURF classifier which is them applied back to the input sub-images. The accuracy of the sub-image segmentations is manually verified and the annotation training and verification processes repeated until the sub-image segmentation is accurate. Once the trained classifier has been verified as accurate, it can be applied to any image set of which the training set is representative.
+[Figure 9] 
+ImageSURF pixel classifier training workflow. A representative set of images are selected and cropped from the full image set and sparsely annotated using a bitmap image software package. The images and annotations are used as the input to train an ImageSURF classifier which is them applied back to the input sub-images. The accuracy of the image segmentations is manually verified and the annotation training and verification processes repeated until the sub-image segmentation is accurate. Once the trained classifier has been verified as accurate, it can be applied to any image set of which the training set is representative.
 
 ## Step 1: Create the training examples
 
@@ -31,5 +32,5 @@ This “random forest” classifier is then be used to segment the training imag
 ## Step 4: Update training set and re-train classifier (if necessary)
 If parts of some images are incorrectly segmented, the annotated images can be updated with additional annotations to provide more examples, and the classifier re-trained using the same process.
 
-## Use the trained ImageSURF classifier
+## Step 5: Use the trained ImageSURF classifier
 Once the representative training set is accurately segmented, the classifier is be saved and batch-applied to segment any number of images acquired under similar circumstances, either manually or in an ImageJ macro workflow, similarly to thresholding (e.g. prior to particle analysis or watershedding, or to generate a region of interest for further analysis). Classifiers can also be shared with colleagues or as supplemental data to allow others to perform segmentations by the same criteria, or applied to existing image sets for re-analysis.
