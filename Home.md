@@ -34,3 +34,6 @@ If parts of some images are incorrectly segmented, the annotated images can be u
 
 ## Step 5: Use the trained ImageSURF classifier
 Once the representative training set is accurately segmented, the classifier is be saved and batch-applied to segment any number of images acquired under similar circumstances, either manually or in an ImageJ macro workflow, similarly to thresholding (e.g. prior to particle analysis or watershedding, or to generate a region of interest for further analysis). Classifiers can also be shared with colleagues or as supplemental data to allow others to perform segmentations by the same criteria, or applied to existing image sets for re-analysis.
+
+# Support
+For support using or extending ImageSURF please use the GitHub issues page [https://github.com/omaraa/ImageSURF/issues](https://github.com/omaraa/ImageSURF/issue) or email Aidan O'Mara at [omaraa@utas.edu.au](mailto:omaraa@utas.edu.au).
