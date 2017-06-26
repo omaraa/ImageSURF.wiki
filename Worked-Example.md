@@ -1,3 +1,5 @@
+**The images from this example can be found in the examples/nomarski folder in the ImageSURF source. The raw images are 8-bit and therefore are used as both the raw and un-annotated image sets.**
+
 The following differential interference contrast image was acquired with a low quality 8 bit greyscale camera. Because of the brightness range, there is no single threshold value which can segment the neurons from the background, making this a good test for the ImageSURF method.
 
 [[https://github.com/omaraa/ImageSURF/blob/master/examples/nomarski/raw-unannotated/Nomarski-7DIV.png]]
